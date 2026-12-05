@@ -52,3 +52,6 @@ make test
 
 Go 1.26 or newer. Running the tests needs no LLVM; `make testdata` rebuilds
 the test objects with clang, llvm-mc and llvm-objdump.
+
+## License
+GPL-2.0, see [LICENSE](LICENSE).
