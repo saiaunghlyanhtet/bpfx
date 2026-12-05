@@ -1,0 +1,157 @@
+
+all.o:	file format elf64-bpf
+
+Disassembly of section .text:
+
+0000000000000000 <.text>:
+       0:	r1 = 0x5
+       1:	r1 = r2
+       2:	r1 += 0x5
+       3:	r1 += r2
+       4:	r1 -= 0x5
+       5:	r1 -= r2
+       6:	r1 *= 0x5
+       7:	r1 *= r2
+       8:	r1 /= 0x5
+       9:	r1 /= r2
+      10:	r1 s/= 0x5
+      11:	r1 s/= r2
+      12:	r1 |= 0x5
+      13:	r1 |= r2
+      14:	r1 &= 0x5
+      15:	r1 &= r2
+      16:	r1 <<= 0x5
+      17:	r1 <<= r2
+      18:	r1 >>= 0x5
+      19:	r1 >>= r2
+      20:	r1 = -r1
+      21:	r1 %= 0x5
+      22:	r1 %= r2
+      23:	r1 s%= 0x5
+      24:	r1 s%= r2
+      25:	r1 ^= 0x5
+      26:	r1 ^= r2
+      27:	r1 s>>= 0x5
+      28:	r1 s>>= r2
+      29:	r1 += -0x8
+      30:	r1 = (s8)r2
+      31:	r1 = (s16)r2
+      32:	r1 = (s32)r2
+      33:	w1 = 0x5
+      34:	w1 = w2
+      35:	w1 += 0x5
+      36:	w1 += w2
+      37:	w1 -= w2
+      38:	w1 *= 0x5
+      39:	w1 /= w2
+      40:	w1 s/= 0x5
+      41:	w1 |= w2
+      42:	w1 &= 0x5
+      43:	w1 <<= 0x5
+      44:	w1 >>= w2
+      45:	w1 = -w1
+      46:	w1 %= 0x5
+      47:	w1 s%= w2
+      48:	w1 ^= 0x5
+      49:	w1 s>>= w2
+      50:	w1 = (s8)w2
+      51:	w1 = (s16)w2
+      52:	r1 = le16 r1
+      53:	r1 = le32 r1
+      54:	r1 = le64 r1
+      55:	r1 = be16 r1
+      56:	r1 = be32 r1
+      57:	r1 = be64 r1
+      58:	r1 = bswap16 r1
+      59:	r1 = bswap32 r1
+      60:	r1 = bswap64 r1
+      61:	w1 = *(u8 *)(r2 + 0x8)
+      62:	w1 = *(u16 *)(r2 + 0x8)
+      63:	w1 = *(u32 *)(r2 + 0x8)
+      64:	r1 = *(u64 *)(r2 + 0x8)
+      65:	w1 = *(u32 *)(r10 - 0x8)
+      66:	r1 = *(s8 *)(r2 + 0x8)
+      67:	r1 = *(s16 *)(r2 + 0x8)
+      68:	r1 = *(s32 *)(r2 + 0x8)
+      69:	*(u8 *)(r1 + 0x8) = w2
+      70:	*(u16 *)(r1 + 0x8) = w2
+      71:	*(u32 *)(r1 + 0x8) = w2
+      72:	*(u64 *)(r1 + 0x8) = r2
+      73:	*(u64 *)(r10 - 0x10) = r2
+      74:	*(u8 *)(r1 + 0x8) = 0x7
+      75:	*(u16 *)(r1 + 0x8) = 0x7
+      76:	*(u32 *)(r1 + 0x8) = 0x7
+      77:	*(u64 *)(r1 + 0x8) = -0x7
+      78:	lock *(u32 *)(r1 + 0x8) += w2
+      79:	lock *(u64 *)(r1 + 0x8) += r2
+      80:	lock *(u64 *)(r1 + 0x8) |= r2
+      81:	lock *(u64 *)(r1 + 0x8) &= r2
+      82:	lock *(u64 *)(r1 + 0x8) ^= r2
+      83:	w2 = atomic_fetch_add((u32 *)(r1 + 0x8), w2)
+      84:	r2 = atomic_fetch_add((u64 *)(r1 + 0x8), r2)
+      85:	r2 = atomic_fetch_or((u64 *)(r1 + 0x8), r2)
+      86:	r2 = atomic_fetch_and((u64 *)(r1 + 0x8), r2)
+      87:	r2 = atomic_fetch_xor((u64 *)(r1 + 0x8), r2)
+      88:	w2 = xchg32_32(r1 + 0x8, w2)
+      89:	r2 = xchg_64(r1 + 0x8, r2)
+      90:	w0 = cmpxchg32_32(r1 + 0x8, w0, w2)
+      91:	r0 = cmpxchg_64(r1 + 0x8, r0, r2)
+      92:	r1 = 0x1122334455667788 ll
+      94:	r1 = -0x1 ll
+      96:	goto +0x1 <L0>
+      97:	if r1 == 0x5 goto +0x1 <L1>
+<L0>:
+      98:	if r1 == r2 goto +0x1 <L2>
+<L1>:
+      99:	if r1 > 0x5 goto +0x1 <L3>
+<L2>:
+     100:	if r1 > r2 goto +0x1 <L4>
+<L3>:
+     101:	if r1 >= 0x5 goto +0x1 <L5>
+<L4>:
+     102:	if r1 >= r2 goto -0x1 <L4>
+<L5>:
+     103:	if r1 & 0x5 goto +0x1 <L6>
+     104:	if r1 & r2 goto +0x1 <L7>
+<L6>:
+     105:	if r1 != 0x5 goto +0x1 <L8>
+<L7>:
+     106:	if r1 != r2 goto +0x1 <L9>
+<L8>:
+     107:	if r1 s> -0x1 goto +0x1 <L10>
+<L9>:
+     108:	if r1 s> r2 goto +0x1 <L11>
+<L10>:
+     109:	if r1 s>= 0x5 goto +0x1 <L12>
+<L11>:
+     110:	if r1 s>= r2 goto +0x1 <L13>
+<L12>:
+     111:	if r1 < 0x5 goto +0x1 <L14>
+<L13>:
+     112:	if r1 < r2 goto +0x1 <L15>
+<L14>:
+     113:	if r1 <= 0x5 goto +0x1 <L16>
+<L15>:
+     114:	if r1 <= r2 goto +0x1 <L17>
+<L16>:
+     115:	if r1 s< 0x5 goto +0x1 <L18>
+<L17>:
+     116:	if r1 s< r2 goto +0x1 <L19>
+<L18>:
+     117:	if r1 s<= 0x5 goto +0x1 <L20>
+<L19>:
+     118:	if r1 s<= r2 goto +0x1 <L21>
+<L20>:
+     119:	if w1 == 0x5 goto +0x1 <L22>
+<L21>:
+     120:	if w1 != w2 goto +0x1 <L23>
+<L22>:
+     121:	if w1 > w2 goto +0x1 <L24>
+<L23>:
+     122:	if w1 s< 0x5 goto +0x1 <L25>
+<L24>:
+     123:	gotol +0x1 <L26>
+<L25>:
+     124:	call 0x1a
+<L26>:
+     125:	exit
