@@ -1,0 +1,16 @@
+version: "2"
+
+linters:
+  # The defaults (errcheck, govet, staticcheck, ineffassign, unused) plus
+  # misspell. Unlike netker, errcheck stays on: bpfx starts clean.
+  default: standard
+  enable:
+    - misspell
+  exclusions:
+    presets:
+      - std-error-handling
+      - common-false-positives
+
+formatters:
+  enable:
+    - gofmt

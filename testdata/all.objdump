@@ -98,60 +98,33 @@ Disassembly of section .text:
       91:	r0 = cmpxchg_64(r1 + 0x8, r0, r2)
       92:	r1 = 0x1122334455667788 ll
       94:	r1 = -0x1 ll
-      96:	goto +0x1 <L0>
-      97:	if r1 == 0x5 goto +0x1 <L1>
-<L0>:
-      98:	if r1 == r2 goto +0x1 <L2>
-<L1>:
-      99:	if r1 > 0x5 goto +0x1 <L3>
-<L2>:
-     100:	if r1 > r2 goto +0x1 <L4>
-<L3>:
-     101:	if r1 >= 0x5 goto +0x1 <L5>
-<L4>:
-     102:	if r1 >= r2 goto -0x1 <L4>
-<L5>:
-     103:	if r1 & 0x5 goto +0x1 <L6>
-     104:	if r1 & r2 goto +0x1 <L7>
-<L6>:
-     105:	if r1 != 0x5 goto +0x1 <L8>
-<L7>:
-     106:	if r1 != r2 goto +0x1 <L9>
-<L8>:
-     107:	if r1 s> -0x1 goto +0x1 <L10>
-<L9>:
-     108:	if r1 s> r2 goto +0x1 <L11>
-<L10>:
-     109:	if r1 s>= 0x5 goto +0x1 <L12>
-<L11>:
-     110:	if r1 s>= r2 goto +0x1 <L13>
-<L12>:
-     111:	if r1 < 0x5 goto +0x1 <L14>
-<L13>:
-     112:	if r1 < r2 goto +0x1 <L15>
-<L14>:
-     113:	if r1 <= 0x5 goto +0x1 <L16>
-<L15>:
-     114:	if r1 <= r2 goto +0x1 <L17>
-<L16>:
-     115:	if r1 s< 0x5 goto +0x1 <L18>
-<L17>:
-     116:	if r1 s< r2 goto +0x1 <L19>
-<L18>:
-     117:	if r1 s<= 0x5 goto +0x1 <L20>
-<L19>:
-     118:	if r1 s<= r2 goto +0x1 <L21>
-<L20>:
-     119:	if w1 == 0x5 goto +0x1 <L22>
-<L21>:
-     120:	if w1 != w2 goto +0x1 <L23>
-<L22>:
-     121:	if w1 > w2 goto +0x1 <L24>
-<L23>:
-     122:	if w1 s< 0x5 goto +0x1 <L25>
-<L24>:
-     123:	gotol +0x1 <L26>
-<L25>:
+      96:	goto +0x1 <.text+0x310>
+      97:	if r1 == 0x5 goto +0x1 <.text+0x318>
+      98:	if r1 == r2 goto +0x1 <.text+0x320>
+      99:	if r1 > 0x5 goto +0x1 <.text+0x328>
+     100:	if r1 > r2 goto +0x1 <.text+0x330>
+     101:	if r1 >= 0x5 goto +0x1 <.text+0x338>
+     102:	if r1 >= r2 goto -0x1 <.text+0x330>
+     103:	if r1 & 0x5 goto +0x1 <.text+0x348>
+     104:	if r1 & r2 goto +0x1 <.text+0x350>
+     105:	if r1 != 0x5 goto +0x1 <.text+0x358>
+     106:	if r1 != r2 goto +0x1 <.text+0x360>
+     107:	if r1 s> -0x1 goto +0x1 <.text+0x368>
+     108:	if r1 s> r2 goto +0x1 <.text+0x370>
+     109:	if r1 s>= 0x5 goto +0x1 <.text+0x378>
+     110:	if r1 s>= r2 goto +0x1 <.text+0x380>
+     111:	if r1 < 0x5 goto +0x1 <.text+0x388>
+     112:	if r1 < r2 goto +0x1 <.text+0x390>
+     113:	if r1 <= 0x5 goto +0x1 <.text+0x398>
+     114:	if r1 <= r2 goto +0x1 <.text+0x3a0>
+     115:	if r1 s< 0x5 goto +0x1 <.text+0x3a8>
+     116:	if r1 s< r2 goto +0x1 <.text+0x3b0>
+     117:	if r1 s<= 0x5 goto +0x1 <.text+0x3b8>
+     118:	if r1 s<= r2 goto +0x1 <.text+0x3c0>
+     119:	if w1 == 0x5 goto +0x1 <.text+0x3c8>
+     120:	if w1 != w2 goto +0x1 <.text+0x3d0>
+     121:	if w1 > w2 goto +0x1 <.text+0x3d8>
+     122:	if w1 s< 0x5 goto +0x1 <.text+0x3e0>
+     123:	gotol +0x1 <.text+0x3e8>
      124:	call 0x1a
-<L26>:
      125:	exit

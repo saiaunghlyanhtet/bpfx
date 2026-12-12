@@ -45,8 +45,9 @@ func TestMatchesLLVMObjdump(t *testing.T) {
 }
 
 // objdumpLine matches "  97:	if r1 == 0x5 goto +0x1 <L1>", dropping the
-// label; a label has no spaces, unlike the "<" and "<=" operators.
-var objdumpLine = regexp.MustCompile(`^\s*(\d+):\s+(.*?)(?:\s+<[\w.]+>)?$`)
+// label (<L1>, or <.text+0x310> from older llvm-objdump); a label has no
+// spaces, unlike the "<" and "<=" operators.
+var objdumpLine = regexp.MustCompile(`^\s*(\d+):\s+(.*?)(?:\s+<[\w.+]+>)?$`)
 
 func readObjdump(t *testing.T, path string) map[int]string {
 	t.Helper()
@@ -64,6 +65,9 @@ func readObjdump(t *testing.T, path string) map[int]string {
 		}
 		idx, _ := strconv.Atoi(m[1])
 		out[idx] = strings.TrimSpace(m[2])
+	}
+	if err := sc.Err(); err != nil {
+		t.Fatal(err)
 	}
 	return out
 }
