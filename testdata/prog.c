@@ -1,6 +1,7 @@
 // Test program for the annotations. Built by "make testdata" with
-// clang -O2 -g -target bpf; only needs <linux/bpf.h>.
-#include <linux/bpf.h>
+// clang -O2 -g -target bpf -nostdinc: it uses no system headers, only the
+// UAPI definitions copied into bpf_uapi.h.
+#include "bpf_uapi.h"
 
 #define SEC(name) __attribute__((section(name), used))
 #define __uint(name, val) int (*name)[val]
